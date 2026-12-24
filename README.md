@@ -4,7 +4,20 @@ Codex CLI와 Desktop의 에이전트 생성 관계, 실제 통신 기록, 작업
 
 ![가상 결제 프로젝트의 서브에이전트 6명을 표시한 터미널 데모](docs/demo.svg)
 
-## 바로 실행하기
+## pip로 설치하기
+
+Python 3.9 이상이 설치된 macOS 또는 Linux에서 실행하세요. PyPI의 동명 패키지와 구분하려면 아래 GitHub 릴리스 주소를 그대로 사용하세요.
+
+```sh
+python3 -m venv "$HOME/.venvs/codex-watch"
+source "$HOME/.venvs/codex-watch/bin/activate"
+python -m pip install https://github.com/suwanly/codex-watch/releases/download/v0.4.4/codex_watch_local-0.4.4-py3-none-any.whl
+codex-watch --demo
+```
+
+`q`로 데모를 닫고 `codex-watch`를 실행하면 실제 세션을 자동으로 찾습니다. 새 터미널에서는 `~/.venvs/codex-watch/bin/codex-watch`로 바로 실행할 수 있습니다.
+
+## 소스에서 바로 실행하기
 
 저장소를 내려받아 프로젝트 루트에서 실행합니다. 데모는 임시 폴더에 가상 세션을 만들어 표시합니다. 실행 중 3초마다 새로운 통신이 발생합니다.
 
