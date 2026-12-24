@@ -11,7 +11,7 @@ codex-watch-kor
 
 실제 세션 없이 둘러보려면 `codex-watch-kor --demo`를 실행하세요.
 
-![가상 결제 프로젝트의 서브에이전트 6명을 표시한 터미널 데모](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/demo.png)
+![가상 결제 프로젝트의 서브에이전트 6명을 표시한 터미널 데모](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/demo-live.jpg)
 
 ## 가상 환경에 설치하기
 
