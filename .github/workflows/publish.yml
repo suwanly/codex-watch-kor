@@ -20,7 +20,7 @@ jobs:
       - run: python -m pip install build twine
       - run: pyproject-build
       - run: python -m twine check --strict dist/*
-      - run: python -m pip install dist/*.whl && codex-watch --demo --once
+      - run: python -m pip install dist/*.whl && codex-watch-kor --demo --once
       - uses: actions/upload-artifact@v4
         with:
           name: distributions

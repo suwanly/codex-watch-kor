@@ -43,7 +43,7 @@ class TerminalNavigation(unittest.TestCase):
         for var in ('COLUMNS', 'LINES'):
             env.pop(var, None)
         self.proc = subprocess.Popen(
-            [sys.executable, '-m', 'codex_watch', '--sessions', temp.name],
+            [sys.executable, '-m', 'codex_watch_kor', '--sessions', temp.name],
             stdin=self.slave,
             stdout=self.slave,
             stderr=self.slave,

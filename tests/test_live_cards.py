@@ -1,8 +1,8 @@
 """Exercise the same desktop event sequence in compact and full terminal views."""
 import unittest
-from codex_watch.monitor import Agent
-from codex_watch.network import exchanges
-from codex_watch.ui import render, width
+from codex_watch_kor.monitor import Agent
+from codex_watch_kor.network import exchanges
+from codex_watch_kor.ui import render, width
 
 
 class LiveCards(unittest.TestCase):

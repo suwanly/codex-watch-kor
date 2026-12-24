@@ -1,5 +1,5 @@
 import unittest
-from codex_watch.activity import Activity, parse_activity
+from codex_watch_kor.activity import Activity, parse_activity
 
 
 class ActivityTests(unittest.TestCase):

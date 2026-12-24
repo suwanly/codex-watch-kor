@@ -1,9 +1,9 @@
 """Geometry checks for the live graph, independent of color and animation."""
 import unittest
 
-from codex_watch.monitor import Agent
-from codex_watch.network import routes
-from codex_watch.ui import render, width
+from codex_watch_kor.monitor import Agent
+from codex_watch_kor.network import routes
+from codex_watch_kor.ui import render, width
 
 
 class StraightLines(unittest.TestCase):
@@ -44,7 +44,7 @@ class StraightLines(unittest.TestCase):
                 self.assertLessEqual(abs(left - right), 1)
 
     def test_uniform_cards_across_worker_counts(self):
-        from codex_watch.network import slots_for
+        from codex_watch_kor.network import slots_for
 
         for cols, rows, heights in (
             (79, 24, (8, 7, 5)), (110, 28, (8, 8, 6)),
@@ -81,7 +81,7 @@ class StraightLines(unittest.TestCase):
         self.assertTrue(all(width(row) <= 110 for row in screen.splitlines()))
 
     def test_diagonal_dots_are_mirrored_and_reversible(self):
-        from codex_watch.network import stroke
+        from codex_watch_kor.network import stroke
         boxes = (('top', 20, 3, 26, 5), ('left', 4, 12, 26, 5), ('right', 36, 12, 26, 5))
         edges = (('top', 'left'), ('left', 'top'), ('top', 'right'), ('right', 'top'))
         paths = routes(boxes, edges, 66, 20)

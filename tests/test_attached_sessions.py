@@ -4,7 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from codex_watch.monitor import Monitor, groups
+from codex_watch_kor.monitor import Monitor, groups
 
 
 class AttachedSessionTests(unittest.TestCase):

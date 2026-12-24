@@ -1,7 +1,7 @@
 """The layout optimizer must improve routing without disturbing repeated frames."""
 import unittest
 
-from codex_watch.network import arrange, routes, slots_for
+from codex_watch_kor.network import arrange, routes, slots_for
 
 
 class LayoutTests(unittest.TestCase):

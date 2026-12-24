@@ -9,9 +9,9 @@ import tempfile
 import time
 import unittest
 
-from codex_watch.demo import populate
-from codex_watch.monitor import Monitor, groups
-from codex_watch.ui import render
+from codex_watch_kor.demo import populate
+from codex_watch_kor.monitor import Monitor, groups
+from codex_watch_kor.ui import render
 
 
 class DashboardTest(unittest.TestCase):
@@ -61,7 +61,7 @@ class DashboardTest(unittest.TestCase):
         self.addCleanup(os.close, slave)
         env = dict(os.environ, LINES='34', COLUMNS='110', NO_COLOR='1')
         proc = subprocess.Popen(
-            [sys.executable, '-m', 'codex_watch', '--demo'],
+            [sys.executable, '-m', 'codex_watch_kor', '--demo'],
             stdin=slave,
             stdout=slave,
             stderr=slave,

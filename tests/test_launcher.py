@@ -17,7 +17,7 @@ class LauncherTest(unittest.TestCase):
         self.addCleanup(os.close, slave)
         with tempfile.TemporaryDirectory() as tmp:
             env = dict(os.environ, CODEX_HOME=tmp, COLUMNS='100', LINES='27')
-            proc = subprocess.Popen([str(root / 'Codex Watch.command')], stdin=slave,
+            proc = subprocess.Popen([str(root / 'codex-watch-kor.command')], stdin=slave,
                                     stdout=slave, stderr=slave, cwd=tmp, env=env)
 
             def wait_for(text):
@@ -30,7 +30,7 @@ class LauncherTest(unittest.TestCase):
 
             try:
                 for key in (b'\n', b'q\n'):
-                    wait_for('CODEX WATCH')
+                    wait_for('CODEX-WATCH-KOR')
                     os.write(master, b'q')
                     wait_for('다시 시작')
                     os.write(master, key)

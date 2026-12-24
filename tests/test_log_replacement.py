@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from codex_watch.monitor import Monitor
+from codex_watch_kor.monitor import Monitor
 
 
 def row(kind, **payload):

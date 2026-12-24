@@ -4,8 +4,8 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from codex_watch.monitor import Monitor
-from codex_watch.__main__ import frame_diff
+from codex_watch_kor.monitor import Monitor
+from codex_watch_kor.__main__ import frame_diff
 
 
 class RefreshTests(unittest.TestCase):

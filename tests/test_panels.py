@@ -1,9 +1,9 @@
 import tempfile
 import unittest
 from pathlib import Path
-from codex_watch.demo import populate
-from codex_watch.monitor import Monitor, groups
-from codex_watch.ui import render, width
+from codex_watch_kor.demo import populate
+from codex_watch_kor.monitor import Monitor, groups
+from codex_watch_kor.ui import render, width
 
 
 class PanelLayoutTests(unittest.TestCase):

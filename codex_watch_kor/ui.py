@@ -291,14 +291,17 @@ def render(
         put(y + box - 2, x + n - 2 - width(stamp), stamp, MUTED)
         put(y + box - 1, x, '╰' + '─' * (n - 2) + '╯', border)
 
-    panels[0].append((0, 13, CYAN))
-    put(0, 0, ' CODEX WATCH ', BG, True)
+    brand = ' CODEX-WATCH-KOR '
+    panels[0].append((0, width(brand), CYAN))
+    put(0, 0, brand, BG, True)
+    view_x = width(brand) + 2
     if simple:
         view = 'list'
-    view_name = fit(view.upper(), w - 25).rstrip()
-    put(0, 15, view_name, TEXT, True)
-    if label and w > 30 + width(view_name):
-        put(0, 17 + width(view_name), fit('·  ' + label, w - 27 - width(view_name)), MUTED)
+    view_name = fit(view.upper(), w - view_x - 10).rstrip()
+    put(0, view_x, view_name, TEXT, True)
+    label_x = view_x + width(view_name) + 2
+    if label and w > label_x + 13:
+        put(0, label_x, fit('·  ' + label, w - label_x - 10), MUTED)
     put(0, w - 9, time.strftime('%H:%M:%S'), MUTED)
     helptext = ' i 상세  u 토큰  o 파일맵  d 경고  g 그래프  t 트리  m 메시지  ←→ 세션  ↑↓ 페이지  ? 도움말  q 종료'
     if view == 'inspector':

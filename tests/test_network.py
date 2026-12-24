@@ -2,11 +2,11 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from codex_watch.demo import populate, tick
-from codex_watch.monitor import Agent, Monitor, groups
-from codex_watch.network import exchanges, routes, writes
-from codex_watch.ui import render, width
-from codex_watch.__main__ import VIEWS
+from codex_watch_kor.demo import populate, tick
+from codex_watch_kor.monitor import Agent, Monitor, groups
+from codex_watch_kor.network import exchanges, routes, writes
+from codex_watch_kor.ui import render, width
+from codex_watch_kor.__main__ import VIEWS
 
 
 class NetworkTests(unittest.TestCase):

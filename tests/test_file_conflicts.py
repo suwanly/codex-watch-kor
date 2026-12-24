@@ -1,7 +1,7 @@
 import unittest
 
-from codex_watch.monitor import Agent, file_path
-from codex_watch.network import writes
+from codex_watch_kor.monitor import Agent, file_path
+from codex_watch_kor.network import writes
 
 
 class FileConflictTests(unittest.TestCase):

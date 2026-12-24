@@ -2,7 +2,7 @@
 import unittest
 from types import SimpleNamespace
 
-from codex_watch.analytics import analytics_rows
+from codex_watch_kor.analytics import analytics_rows
 
 NOW = 1800000000
 

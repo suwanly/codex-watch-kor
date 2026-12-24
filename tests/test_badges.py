@@ -3,10 +3,10 @@ import tempfile
 import unittest
 from pathlib import Path
 from contextlib import closing
-from codex_watch.compaction import StartSignals
-from codex_watch.details import MUTED, effort_badge, compression_note
-from codex_watch.monitor import Agent
-from codex_watch.ui import HELP
+from codex_watch_kor.compaction import StartSignals
+from codex_watch_kor.details import MUTED, effort_badge, compression_note
+from codex_watch_kor.monitor import Agent
+from codex_watch_kor.ui import HELP
 
 
 class BadgeTests(unittest.TestCase):

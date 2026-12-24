@@ -2,9 +2,9 @@
 import unittest
 from unittest.mock import patch
 
-from codex_watch.monitor import Agent
-from codex_watch.network import routes, slots_for
-from codex_watch.ui import render, width
+from codex_watch_kor.monitor import Agent
+from codex_watch_kor.network import routes, slots_for
+from codex_watch_kor.ui import render, width
 
 
 def cycle(count):
@@ -24,7 +24,7 @@ def cycle(count):
 
 
 class GraphStress(unittest.TestCase):
-    @patch('codex_watch.ui.time.time', return_value=100)
+    @patch('codex_watch_kor.ui.time.time', return_value=100)
     def test_worker_cycles_and_pages(self, _clock):
         for count in range(1, 16):
             pair = cycle(count)
@@ -73,7 +73,7 @@ class GraphStress(unittest.TestCase):
         self.assertNotEqual(first.splitlines()[3:-1], second.splitlines()[3:-1])
         self.assertIn('q 종료', second.splitlines()[-1])
 
-    @patch('codex_watch.ui.time.time', return_value=1_800_000_000)
+    @patch('codex_watch_kor.ui.time.time', return_value=1_800_000_000)
     def test_missing_timestamp_is_not_an_epoch_age(self, _clock):
         root = Agent('root', last=0)
         screen = render((root, []), 38, 10, color=False)
@@ -90,7 +90,7 @@ class GraphStress(unittest.TestCase):
             self.assertEqual(row[19 + 4 * (dest - 1)], '●')
 
     def test_worker_completion_and_resume_keep_the_same_page(self):
-        from codex_watch.monitor import groups
+        from codex_watch_kor.monitor import groups
 
         root, workers = cycle(7)
         agents = {a.id: a for a in [root] + workers}

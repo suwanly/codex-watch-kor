@@ -233,21 +233,21 @@ def prices(value):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Codex CLI · Desktop 로컬 세션 모니터')
+    parser = argparse.ArgumentParser(prog='codex-watch-kor', description='Codex CLI · Desktop 로컬 세션 모니터')
     parser.add_argument('--color', action='store_true', help='256색 테마 강제 적용')
     parser.add_argument('--agent', type=int, default=0, help='Inspector 번호 (0 메인, 1부터 생성 순서)')
     parser.add_argument(
-        '--budget', type=amount, default=os.getenv('CODEX_WATCH_BUDGET'), help='표시 스레드 예산 USD'
+        '--budget', type=amount, default=os.getenv('CODEX_WATCH_KOR_BUDGET', os.getenv('CODEX_WATCH_BUDGET')), help='표시 스레드 예산 USD'
     )
     parser.add_argument(
-        '--rates', type=prices, default=os.getenv('CODEX_WATCH_RATES'), help='백만 토큰당 USD 단가 (입력,캐시,출력)'
+        '--rates', type=prices, default=os.getenv('CODEX_WATCH_KOR_RATES', os.getenv('CODEX_WATCH_RATES')), help='백만 토큰당 USD 단가 (입력,캐시,출력)'
     )
     parser.add_argument('--stall-seconds', type=int, default=600, help='정체 경고까지 무활동 초 (기본 600)')
     parser.add_argument('--jsonl-only', action='store_true', help='세션 JSONL만 읽고 진단 DB의 압축 신호 생략')
     parser.add_argument('--demo', action='store_true', help='가상 에이전트 6명으로 미리 보기')
     parser.add_argument('--once', action='store_true', help='한 화면 출력 후 종료')
     parser.add_argument('--view', choices=VIEWS, default='graph', help='시작 화면')
-    parser.add_argument('--version', action='version', version='%(prog)s 0.4.5')
+    parser.add_argument('--version', action='version', version='%(prog)s 0.4.6')
     parser.add_argument('--list', action='store_true', help='목록으로 시작')
     parser.add_argument('--hours', type=int, default=24, help='최근 로그 검색 범위 (기본 24시간)')
     parser.add_argument('--sessions', type=Path, help='sessions 디렉터리 지정')

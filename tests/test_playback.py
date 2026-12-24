@@ -1,8 +1,8 @@
 import unittest
 
-from codex_watch.activity import Activity
-from codex_watch.monitor import Agent
-from codex_watch.playback import CardPlayback
+from codex_watch_kor.activity import Activity
+from codex_watch_kor.monitor import Agent
+from codex_watch_kor.playback import CardPlayback
 
 
 class PlaybackTests(unittest.TestCase):

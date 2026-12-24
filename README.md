@@ -1,4 +1,4 @@
-# Codex Watch
+# codex-watch-kor
 
 Codex CLI와 Desktop의 에이전트 생성 관계, 실제 통신 기록, 작업 구간과 파일 변경을 한 터미널에서 관찰합니다. 로컬 JSONL 로그를 직접 읽으며 OMX, tmux, API 키가 필요 없습니다. Python 3.9 이상과 macOS 또는 Linux 터미널을 사용합니다.
 
@@ -6,36 +6,36 @@ Codex CLI와 Desktop의 에이전트 생성 관계, 실제 통신 기록, 작업
 
 ```sh
 pip install codex-watch-kor
-codex-watch
+codex-watch-kor
 ```
 
-실제 세션 없이 둘러보려면 `codex-watch --demo`를 실행하세요.
+실제 세션 없이 둘러보려면 `codex-watch-kor --demo`를 실행하세요.
 
-![가상 결제 프로젝트의 서브에이전트 6명을 표시한 터미널 데모](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/demo.svg)
+![가상 결제 프로젝트의 서브에이전트 6명을 표시한 터미널 데모](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/demo.svg)
 
 ## 가상 환경에 설치하기
 
-Python 3.9 이상이 설치된 macOS 또는 Linux에서 실행하세요. 패키지 이름은 `codex-watch-kor`이고 실행 명령은 `codex-watch`입니다. 기존 v0.4.4 패키지가 설치된 환경에서는 먼저 `python -m pip uninstall codex-watch-local`을 실행하세요. 두 패키지가 같은 실행 명령을 사용합니다.
+Python 3.9 이상이 설치된 macOS 또는 Linux에서 실행하세요. 0.4.5 사용자는 `python -m pip install -U codex-watch-kor`로 업데이트하세요.
 
 ```sh
-python3 -m venv "$HOME/.venvs/codex-watch"
-source "$HOME/.venvs/codex-watch/bin/activate"
+python3 -m venv "$HOME/.venvs/codex-watch-kor"
+source "$HOME/.venvs/codex-watch-kor/bin/activate"
 python -m pip install codex-watch-kor
-codex-watch --demo
+codex-watch-kor --demo
 ```
 
-`q`로 데모를 닫고 `codex-watch`를 실행하면 실제 세션을 자동으로 찾습니다. 새 터미널에서는 `~/.venvs/codex-watch/bin/codex-watch`로 바로 실행할 수 있습니다.
+`q`로 데모를 닫고 `codex-watch-kor`를 실행하면 실제 세션을 자동으로 찾습니다. 새 터미널에서는 `~/.venvs/codex-watch-kor/bin/codex-watch-kor`로 바로 실행할 수 있습니다.
 
 ## 소스에서 바로 실행하기
 
 저장소를 내려받아 프로젝트 루트에서 실행합니다. 데모는 임시 폴더에 가상 세션을 만들어 표시합니다. 실행 중 3초마다 새로운 통신이 발생합니다.
 
 ```sh
-python3 -m codex_watch --demo
-python3 -m codex_watch
+python3 -m codex_watch_kor --demo
+python3 -m codex_watch_kor
 ```
 
-macOS에서는 `Codex Watch.command`를 더블클릭해도 됩니다. 더블클릭으로 실행한 경우 모니터 종료 후 Enter로 다시 시작하거나 s와 Enter로 셸을 열 수 있습니다. q와 Enter를 누르면 실행 창의 작업을 끝냅니다. 110열 × 36행 이상을 권장합니다. 79열 또는 23행보다 작은 창에서는 목록으로 바뀝니다.
+macOS에서는 `codex-watch-kor.command`를 더블클릭해도 됩니다. 더블클릭으로 실행한 경우 모니터 종료 후 Enter로 다시 시작하거나 s와 Enter로 셸을 열 수 있습니다. q와 Enter를 누르면 실행 창의 작업을 끝냅니다. 110열 × 36행 이상을 권장합니다. 79열 또는 23행보다 작은 창에서는 목록으로 바뀝니다.
 
 ## 명령어 설치
 
@@ -44,9 +44,9 @@ macOS에서는 `Codex Watch.command`를 더블클릭해도 됩니다. 더블클�
 ```sh
 python3 build.py
 mkdir -p "$HOME/.local/bin"
-install -m 755 dist/codex-watch "$HOME/.local/bin/codex-watch"
+install -m 755 dist/codex-watch-kor "$HOME/.local/bin/codex-watch-kor"
 export PATH="$HOME/.local/bin:$PATH"
-codex-watch
+codex-watch-kor
 ```
 
 Python 패키지로 설치하려면 가상 환경에서 `python3 -m pip install .`을 사용합니다. 위 방식으로 설치한 실행 파일은 해당 파일 하나를 지우면 제거됩니다. 패키지 설치는 `python3 -m pip uninstall codex-watch-kor`로 제거합니다.
@@ -57,11 +57,11 @@ Python 패키지로 설치하려면 가상 환경에서 `python3 -m pip install 
 
 | 화면 | 읽는 방법 |
 | --- | --- |
-| [Inspector](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/inspector.svg) · i | 왼쪽에서 부모와 자식을, 오른쪽에서 상태와 모델을 확인합니다. ← →로 에이전트를 전환합니다. 새 로그가 발견되어 순서가 바뀌어도 같은 스레드를 계속 보여 줍니다. 선택한 스레드가 목록에서 사라지면 메인으로 돌아갑니다. |
-| [토큰](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/tokens.svg) · u | 위쪽 막대는 계정 한도의 남은 비율, 아래쪽 막대는 표시된 스레드의 누적 토큰 중 각 스레드가 차지하는 비율입니다. |
-| [경고](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/alerts.svg) · d | 유형별 건수와 기준 아래에 경고가 발생한 에이전트의 최근 활동을 표시합니다. |
-| [트리](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/tree.svg) · t | 생성 관계와 모델, 추론 수준, 상태, 토큰을 비교합니다. 세로 공간이 충분하면 작업 설명도 표시합니다. |
-| [파일](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/ownership.svg) · o | 같은 파일을 수정한 에이전트와 시각을 비교합니다. |
+| [Inspector](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/inspector.svg) · i | 왼쪽에서 부모와 자식을, 오른쪽에서 상태와 모델을 확인합니다. ← →로 에이전트를 전환합니다. 새 로그가 발견되어 순서가 바뀌어도 같은 스레드를 계속 보여 줍니다. 선택한 스레드가 목록에서 사라지면 메인으로 돌아갑니다. |
+| [토큰](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/tokens.svg) · u | 위쪽 막대는 계정 한도의 남은 비율, 아래쪽 막대는 표시된 스레드의 누적 토큰 중 각 스레드가 차지하는 비율입니다. |
+| [경고](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/alerts.svg) · d | 유형별 건수와 기준 아래에 경고가 발생한 에이전트의 최근 활동을 표시합니다. |
+| [트리](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/tree.svg) · t | 생성 관계와 모델, 추론 수준, 상태, 토큰을 비교합니다. 세로 공간이 충분하면 작업 설명도 표시합니다. |
+| [파일](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/ownership.svg) · o | 같은 파일을 수정한 에이전트와 시각을 비교합니다. |
 
 ## 화면 읽기
 
@@ -93,14 +93,14 @@ Python 패키지로 설치하려면 가상 환경에서 `python3 -m pip install 
 | q 또는 Ctrl+C | 모니터만 종료 |
 
 ```sh
-codex-watch --view messages  # 메시지 화면으로 시작
-codex-watch --demo --view matrix  # 전체 방향 행렬 데모
-codex-watch --once       # 현재 화면 한 번 출력
-codex-watch --jsonl-only # 진단 DB를 읽지 않고 세션 로그만 사용
-codex-watch --hours 72   # 최근 72시간 이내 수정된 로그 확인
-codex-watch --list       # 상세 목록으로 시작
-codex-watch --color      # NO_COLOR 설정과 관계없이 256색 사용
-codex-watch --sessions /path/to/sessions
+codex-watch-kor --view messages  # 메시지 화면으로 시작
+codex-watch-kor --demo --view matrix  # 전체 방향 행렬 데모
+codex-watch-kor --once       # 현재 화면 한 번 출력
+codex-watch-kor --jsonl-only # 진단 DB를 읽지 않고 세션 로그만 사용
+codex-watch-kor --hours 72   # 최근 72시간 이내 수정된 로그 확인
+codex-watch-kor --list       # 상세 목록으로 시작
+codex-watch-kor --color      # NO_COLOR 설정과 관계없이 256색 사용
+codex-watch-kor --sessions /path/to/sessions
 ```
 
 Desktop에서 원본과 연결된 임시 분기에 설정이나 중단 기록만 남은 경우, 원본이 목록에 있으면 해당 분기를 세션 수에서 제외합니다. 같은 프로젝트의 별도 세션, 실제 작업이 시작된 분기와 일반적인 중단 세션은 계속 표시합니다.
@@ -133,7 +133,7 @@ Desktop에서 원본과 연결된 임시 분기에 설정이나 중단 기록만
 
 `i`에서 현재 턴의 최근 공개 진행 설명과 최종 응답을 읽을 수 있습니다. 화면 폭에 맞춰 공백과 줄바꿈을 정리하고, 일부 민감한 값과 제어 문자를 제거합니다. 명령은 식별할 수 있는 실행명, 일부 옵션과 파일명 위주로 표시합니다. 임의 스크립트 본문이나 명령 출력은 표시하지 않습니다. 긴 내용은 ↑ ↓로 넘기세요.
 
-[Timeline 미리보기](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/timeline.svg) · `l`에서 실행 구간 아래에 각 스레드의 최근 활동을 최신순으로 표시합니다. 스레드당 최대 256건을 메모리에 유지합니다. `h`로 이전 작업을 포함할 수 있습니다. 같은 공개 메시지가 두 형식으로 기록돼도 한 번만 표시합니다.
+[Timeline 미리보기](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/timeline.svg) · `l`에서 실행 구간 아래에 각 스레드의 최근 활동을 최신순으로 표시합니다. 스레드당 최대 256건을 메모리에 유지합니다. `h`로 이전 작업을 포함할 수 있습니다. 같은 공개 메시지가 두 형식으로 기록돼도 한 번만 표시합니다.
 
 ## 에이전트와 자동 배치
 
@@ -166,13 +166,13 @@ u 화면은 선택한 그룹의 최신 사용 한도 기록을 사용합니다. 
 다음은 **가상 단가**로 예산 계산을 시험하는 예시입니다.
 
 ```sh
-codex-watch --demo --view tokens --budget 10 --rates 2,0.5,8
-codex-watch --view inspector --agent 1
-codex-watch --view ownership
-codex-watch --view alerts --stall-seconds 600
+codex-watch-kor --demo --view tokens --budget 10 --rates 2,0.5,8
+codex-watch-kor --view inspector --agent 1
+codex-watch-kor --view ownership
+codex-watch-kor --view alerts --stall-seconds 600
 ```
 
---rates 순서는 백만 토큰당 일반 입력, 캐시 입력, 출력의 USD 단가입니다. 입력에서 캐시 분량을 먼저 빼고 각각 계산합니다. --budget은 같은 범위의 USD 예산입니다. 환경 변수 CODEX_WATCH_RATES와 CODEX_WATCH_BUDGET으로도 지정할 수 있습니다. 단가를 설정하지 않으면 달러 금액을 표시하지 않습니다. 사용량이 불완전하면 계산을 보류합니다. 혼합 모델도 한 세트의 단가로 계산하므로 실제 남은 결제 잔액이 아닌 사용자가 정한 예산 기준 추정치입니다.
+--rates 순서는 백만 토큰당 일반 입력, 캐시 입력, 출력의 USD 단가입니다. 입력에서 캐시 분량을 먼저 빼고 각각 계산합니다. --budget은 같은 범위의 USD 예산입니다. 환경 변수 CODEX_WATCH_KOR_RATES와 CODEX_WATCH_KOR_BUDGET으로도 지정할 수 있습니다. 단가를 설정하지 않으면 달러 금액을 표시하지 않습니다. 사용량이 불완전하면 계산을 보류합니다. 혼합 모델도 한 세트의 단가로 계산하므로 실제 남은 결제 잔액이 아닌 사용자가 정한 예산 기준 추정치입니다.
 
 ## 정체와 반복 감지
 
@@ -203,7 +203,7 @@ codex-watch --view alerts --stall-seconds 600
 ```sh
 python3 -m unittest discover -s tests -v
 python3 build.py
-dist/codex-watch --demo --once
+dist/codex-watch-kor --demo --once
 ```
 
-GitHub Actions 설정은 macOS와 Linux에서 테스트와 데모 실행을 검사합니다. 릴리스에 포함할 단일 실행 파일은 `dist/codex-watch`입니다. 실행하는 컴퓨터에도 Python 3.9 이상이 필요합니다.
+GitHub Actions 설정은 macOS와 Linux에서 테스트와 데모 실행을 검사합니다. 릴리스에 포함할 단일 실행 파일은 `dist/codex-watch-kor`입니다. 실행하는 컴퓨터에도 Python 3.9 이상이 필요합니다.

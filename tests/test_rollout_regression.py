@@ -4,8 +4,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from codex_watch.monitor import Agent, Monitor
-from codex_watch.ui import render
+from codex_watch_kor.monitor import Agent, Monitor
+from codex_watch_kor.ui import render
 
 
 class RolloutRegression(unittest.TestCase):

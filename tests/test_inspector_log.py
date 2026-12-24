@@ -1,10 +1,10 @@
 import unittest
 
-from codex_watch.activity import Activity
-from codex_watch.details import RED, clock
-from codex_watch.inspector import dashboard_rows, extra_rows
-from codex_watch.monitor import Agent
-from codex_watch.ui import width
+from codex_watch_kor.activity import Activity
+from codex_watch_kor.details import RED, clock
+from codex_watch_kor.inspector import dashboard_rows, extra_rows
+from codex_watch_kor.monitor import Agent
+from codex_watch_kor.ui import width
 
 
 class InspectorLogTests(unittest.TestCase):

@@ -7,7 +7,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from uuid import uuid4
 
-from codex_watch.monitor import Monitor
+from codex_watch_kor.monitor import Monitor
 
 
 def record(kind, **payload):

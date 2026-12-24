@@ -2,9 +2,9 @@
 import unittest
 from unittest.mock import patch
 
-from codex_watch.monitor import Agent
-from codex_watch.network import routes, slots_for
-from codex_watch.ui import render, split, width, worker_limit
+from codex_watch_kor.monitor import Agent
+from codex_watch_kor.network import routes, slots_for
+from codex_watch_kor.ui import render, split, width, worker_limit
 
 
 class GraphRegression(unittest.TestCase):
@@ -51,7 +51,7 @@ class GraphRegression(unittest.TestCase):
         a = Agent('a', parent='root', name='worker', status='running')
         for t in [95, 96, 97]:
             a.ingest(dict(type='exec_command_end', command='pytest', exit_code=1), t)
-        with patch('codex_watch.ui.time.time', return_value=100):
+        with patch('codex_watch_kor.ui.time.time', return_value=100):
             for cols in (38, 39, 60):
                 rows = render((Agent('r'), [a]), cols, 12, color=False).splitlines()
                 self.assertIn('orchestrator', rows[3])

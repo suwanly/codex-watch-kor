@@ -3,9 +3,9 @@ import time
 import unittest
 from pathlib import Path
 
-from codex_watch.demo import populate
-from codex_watch.monitor import Agent, Monitor, groups
-from codex_watch.ui import render, width
+from codex_watch_kor.demo import populate
+from codex_watch_kor.monitor import Agent, Monitor, groups
+from codex_watch_kor.ui import render, width
 
 
 class ScreenTests(unittest.TestCase):

@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from codex_watch.monitor import Agent, Monitor
+from codex_watch_kor.monitor import Agent, Monitor
 
 
 class CompactionTests(unittest.TestCase):

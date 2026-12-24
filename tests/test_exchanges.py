@@ -1,8 +1,8 @@
 """Verify resolution and pairing of agent-to-agent traffic."""
 import unittest
 
-from codex_watch.monitor import Agent
-from codex_watch.network import exchanges
+from codex_watch_kor.monitor import Agent
+from codex_watch_kor.network import exchanges
 
 
 class ExchangeTests(unittest.TestCase):
@@ -61,7 +61,7 @@ class ExchangeTests(unittest.TestCase):
         self.assertEqual([e[0] for e in exchanges(self.nodes)], [1, 63, 75, 166])
 
     def test_failed_send_does_not_create_edge_or_match_retry(self):
-        from codex_watch.ui import render
+        from codex_watch_kor.ui import render
 
         for i in (1, 2):
             self.a.ingest(
