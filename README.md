@@ -6,12 +6,12 @@ Codex CLI와 Desktop의 에이전트 생성 관계, 실제 통신 기록, 작업
 
 ## pip로 설치하기
 
-Python 3.9 이상이 설치된 macOS 또는 Linux에서 실행하세요. 아래 명령은 GitHub에서 직접 설치합니다. 기존 v0.4.4 패키지가 설치된 환경에서는 먼저 `python -m pip uninstall codex-watch-local`을 실행하세요. 두 패키지가 같은 실행 명령을 사용합니다.
+Python 3.9 이상이 설치된 macOS 또는 Linux에서 실행하세요. 패키지 이름은 `codex-watch-kor`이고 실행 명령은 `codex-watch`입니다. 기존 v0.4.4 패키지가 설치된 환경에서는 먼저 `python -m pip uninstall codex-watch-local`을 실행하세요. 두 패키지가 같은 실행 명령을 사용합니다.
 
 ```sh
 python3 -m venv "$HOME/.venvs/codex-watch"
 source "$HOME/.venvs/codex-watch/bin/activate"
-python -m pip install https://github.com/suwanly/codex-watch/archive/refs/heads/main.zip
+python -m pip install codex-watch-kor
 codex-watch --demo
 ```
 
