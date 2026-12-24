@@ -3,13 +3,17 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "codex-watch-local"
-version = "0.4.4"
-description = "Live local terminal dashboard for Codex CLI and Desktop subagents"
+name = "codex-watch-kor"
+version = "0.4.5"
+description = "Codex CLI와 Desktop의 멀티에이전트 작업을 실시간으로 보여주는 한국어 터미널 모니터"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = []
 classifiers = ["Environment :: Console", "Operating System :: POSIX"]
+
+[project.urls]
+Homepage = "https://github.com/suwanly/codex-watch"
+Issues = "https://github.com/suwanly/codex-watch/issues"
 
 [project.scripts]
 codex-watch = "codex_watch.__main__:main"

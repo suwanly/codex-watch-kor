@@ -2,16 +2,16 @@
 
 Codex CLI와 Desktop의 에이전트 생성 관계, 실제 통신 기록, 작업 구간과 파일 변경을 한 터미널에서 관찰합니다. 로컬 JSONL 로그를 직접 읽으며 OMX, tmux, API 키가 필요 없습니다. Python 3.9 이상과 macOS 또는 Linux 터미널을 사용합니다.
 
-![가상 결제 프로젝트의 서브에이전트 6명을 표시한 터미널 데모](docs/demo.svg)
+![가상 결제 프로젝트의 서브에이전트 6명을 표시한 터미널 데모](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/demo.svg)
 
 ## pip로 설치하기
 
-Python 3.9 이상이 설치된 macOS 또는 Linux에서 실행하세요. PyPI의 동명 패키지와 구분하려면 아래 GitHub 릴리스 주소를 그대로 사용하세요.
+Python 3.9 이상이 설치된 macOS 또는 Linux에서 실행하세요. 아래 명령은 GitHub에서 직접 설치합니다. 기존 v0.4.4 패키지가 설치된 환경에서는 먼저 `python -m pip uninstall codex-watch-local`을 실행하세요. 두 패키지가 같은 실행 명령을 사용합니다.
 
 ```sh
 python3 -m venv "$HOME/.venvs/codex-watch"
 source "$HOME/.venvs/codex-watch/bin/activate"
-python -m pip install https://github.com/suwanly/codex-watch/releases/download/v0.4.4/codex_watch_local-0.4.4-py3-none-any.whl
+python -m pip install https://github.com/suwanly/codex-watch/archive/refs/heads/main.zip
 codex-watch --demo
 ```
 
@@ -40,7 +40,7 @@ export PATH="$HOME/.local/bin:$PATH"
 codex-watch
 ```
 
-Python 패키지로 설치하려면 가상 환경에서 `python3 -m pip install .`을 사용합니다. 위 방식으로 설치한 실행 파일은 해당 파일 하나를 지우면 제거됩니다. 패키지 설치는 `python3 -m pip uninstall codex-watch-local`로 제거합니다.
+Python 패키지로 설치하려면 가상 환경에서 `python3 -m pip install .`을 사용합니다. 위 방식으로 설치한 실행 파일은 해당 파일 하나를 지우면 제거됩니다. 패키지 설치는 `python3 -m pip uninstall codex-watch-kor`로 제거합니다.
 
 ## 상세 화면
 
@@ -48,11 +48,11 @@ Python 패키지로 설치하려면 가상 환경에서 `python3 -m pip install 
 
 | 화면 | 읽는 방법 |
 | --- | --- |
-| [Inspector](docs/inspector.svg) · i | 왼쪽에서 부모와 자식을, 오른쪽에서 상태와 모델을 확인합니다. ← →로 에이전트를 전환합니다. 새 로그가 발견되어 순서가 바뀌어도 같은 스레드를 계속 보여 줍니다. 선택한 스레드가 목록에서 사라지면 메인으로 돌아갑니다. |
-| [토큰](docs/tokens.svg) · u | 위쪽 막대는 계정 한도의 남은 비율, 아래쪽 막대는 표시된 스레드의 누적 토큰 중 각 스레드가 차지하는 비율입니다. |
-| [경고](docs/alerts.svg) · d | 유형별 건수와 기준 아래에 경고가 발생한 에이전트의 최근 활동을 표시합니다. |
-| [트리](docs/tree.svg) · t | 생성 관계와 모델, 추론 수준, 상태, 토큰을 비교합니다. 세로 공간이 충분하면 작업 설명도 표시합니다. |
-| [파일](docs/ownership.svg) · o | 같은 파일을 수정한 에이전트와 시각을 비교합니다. |
+| [Inspector](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/inspector.svg) · i | 왼쪽에서 부모와 자식을, 오른쪽에서 상태와 모델을 확인합니다. ← →로 에이전트를 전환합니다. 새 로그가 발견되어 순서가 바뀌어도 같은 스레드를 계속 보여 줍니다. 선택한 스레드가 목록에서 사라지면 메인으로 돌아갑니다. |
+| [토큰](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/tokens.svg) · u | 위쪽 막대는 계정 한도의 남은 비율, 아래쪽 막대는 표시된 스레드의 누적 토큰 중 각 스레드가 차지하는 비율입니다. |
+| [경고](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/alerts.svg) · d | 유형별 건수와 기준 아래에 경고가 발생한 에이전트의 최근 활동을 표시합니다. |
+| [트리](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/tree.svg) · t | 생성 관계와 모델, 추론 수준, 상태, 토큰을 비교합니다. 세로 공간이 충분하면 작업 설명도 표시합니다. |
+| [파일](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/ownership.svg) · o | 같은 파일을 수정한 에이전트와 시각을 비교합니다. |
 
 ## 화면 읽기
 
@@ -124,7 +124,7 @@ Desktop에서 원본과 연결된 임시 분기에 설정이나 중단 기록만
 
 `i`에서 현재 턴의 최근 공개 진행 설명과 최종 응답을 읽을 수 있습니다. 화면 폭에 맞춰 공백과 줄바꿈을 정리하고, 일부 민감한 값과 제어 문자를 제거합니다. 명령은 식별할 수 있는 실행명, 일부 옵션과 파일명 위주로 표시합니다. 임의 스크립트 본문이나 명령 출력은 표시하지 않습니다. 긴 내용은 ↑ ↓로 넘기세요.
 
-[Timeline 미리보기](docs/timeline.svg) · `l`에서 실행 구간 아래에 각 스레드의 최근 활동을 최신순으로 표시합니다. 스레드당 최대 256건을 메모리에 유지합니다. `h`로 이전 작업을 포함할 수 있습니다. 같은 공개 메시지가 두 형식으로 기록돼도 한 번만 표시합니다.
+[Timeline 미리보기](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/timeline.svg) · `l`에서 실행 구간 아래에 각 스레드의 최근 활동을 최신순으로 표시합니다. 스레드당 최대 256건을 메모리에 유지합니다. `h`로 이전 작업을 포함할 수 있습니다. 같은 공개 메시지가 두 형식으로 기록돼도 한 번만 표시합니다.
 
 ## 에이전트와 자동 배치
 

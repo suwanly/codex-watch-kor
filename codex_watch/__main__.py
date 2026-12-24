@@ -247,7 +247,7 @@ def main():
     parser.add_argument('--demo', action='store_true', help='가상 에이전트 6명으로 미리 보기')
     parser.add_argument('--once', action='store_true', help='한 화면 출력 후 종료')
     parser.add_argument('--view', choices=VIEWS, default='graph', help='시작 화면')
-    parser.add_argument('--version', action='version', version='%(prog)s 0.4.4')
+    parser.add_argument('--version', action='version', version='%(prog)s 0.4.5')
     parser.add_argument('--list', action='store_true', help='목록으로 시작')
     parser.add_argument('--hours', type=int, default=24, help='최근 로그 검색 범위 (기본 24시간)')
     parser.add_argument('--sessions', type=Path, help='sessions 디렉터리 지정')
