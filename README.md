@@ -2,9 +2,18 @@
 
 Codex CLI와 Desktop의 에이전트 생성 관계, 실제 통신 기록, 작업 구간과 파일 변경을 한 터미널에서 관찰합니다. 로컬 JSONL 로그를 직접 읽으며 OMX, tmux, API 키가 필요 없습니다. Python 3.9 이상과 macOS 또는 Linux 터미널을 사용합니다.
 
+[PyPI에서 pip로 설치](https://pypi.org/project/codex-watch-kor/)한 뒤 바로 실행할 수 있습니다.
+
+```sh
+pip install codex-watch-kor
+codex-watch
+```
+
+실제 세션 없이 둘러보려면 `codex-watch --demo`를 실행하세요.
+
 ![가상 결제 프로젝트의 서브에이전트 6명을 표시한 터미널 데모](https://raw.githubusercontent.com/suwanly/codex-watch/main/docs/demo.svg)
 
-## pip로 설치하기
+## 가상 환경에 설치하기
 
 Python 3.9 이상이 설치된 macOS 또는 Linux에서 실행하세요. 패키지 이름은 `codex-watch-kor`이고 실행 명령은 `codex-watch`입니다. 기존 v0.4.4 패키지가 설치된 환경에서는 먼저 `python -m pip uninstall codex-watch-local`을 실행하세요. 두 패키지가 같은 실행 명령을 사용합니다.
 
