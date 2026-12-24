@@ -11,7 +11,7 @@ codex-watch-kor
 
 실제 세션 없이 둘러보려면 `codex-watch-kor --demo`를 실행하세요.
 
-![가상 결제 프로젝트의 서브에이전트 6명을 표시한 터미널 데모](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/demo.svg)
+![가상 결제 프로젝트의 서브에이전트 6명을 표시한 터미널 데모](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/demo.png)
 
 ## 가상 환경에 설치하기
 
@@ -57,11 +57,11 @@ Python 패키지로 설치하려면 가상 환경에서 `python3 -m pip install 
 
 | 화면 | 읽는 방법 |
 | --- | --- |
-| [Inspector](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/inspector.svg) · i | 왼쪽에서 부모와 자식을, 오른쪽에서 상태와 모델을 확인합니다. ← →로 에이전트를 전환합니다. 새 로그가 발견되어 순서가 바뀌어도 같은 스레드를 계속 보여 줍니다. 선택한 스레드가 목록에서 사라지면 메인으로 돌아갑니다. |
-| [토큰](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/tokens.svg) · u | 위쪽 막대는 계정 한도의 남은 비율, 아래쪽 막대는 표시된 스레드의 누적 토큰 중 각 스레드가 차지하는 비율입니다. |
-| [경고](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/alerts.svg) · d | 유형별 건수와 기준 아래에 경고가 발생한 에이전트의 최근 활동을 표시합니다. |
-| [트리](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/tree.svg) · t | 생성 관계와 모델, 추론 수준, 상태, 토큰을 비교합니다. 세로 공간이 충분하면 작업 설명도 표시합니다. |
-| [파일](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/ownership.svg) · o | 같은 파일을 수정한 에이전트와 시각을 비교합니다. |
+| [Inspector](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/inspector.png) · i | 왼쪽에서 부모와 자식을, 오른쪽에서 상태와 모델을 확인합니다. ← →로 에이전트를 전환합니다. 새 로그가 발견되어 순서가 바뀌어도 같은 스레드를 계속 보여 줍니다. 선택한 스레드가 목록에서 사라지면 메인으로 돌아갑니다. |
+| [토큰](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/tokens.png) · u | 위쪽 막대는 계정 한도의 남은 비율, 아래쪽 막대는 표시된 스레드의 누적 토큰 중 각 스레드가 차지하는 비율입니다. |
+| [경고](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/alerts.png) · d | 유형별 건수와 기준 아래에 경고가 발생한 에이전트의 최근 활동을 표시합니다. |
+| [트리](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/tree.png) · t | 생성 관계와 모델, 추론 수준, 상태, 토큰을 비교합니다. 세로 공간이 충분하면 작업 설명도 표시합니다. |
+| [파일](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/ownership.png) · o | 같은 파일을 수정한 에이전트와 시각을 비교합니다. |
 
 ## 화면 읽기
 
@@ -133,7 +133,7 @@ Desktop에서 원본과 연결된 임시 분기에 설정이나 중단 기록만
 
 `i`에서 현재 턴의 최근 공개 진행 설명과 최종 응답을 읽을 수 있습니다. 화면 폭에 맞춰 공백과 줄바꿈을 정리하고, 일부 민감한 값과 제어 문자를 제거합니다. 명령은 식별할 수 있는 실행명, 일부 옵션과 파일명 위주로 표시합니다. 임의 스크립트 본문이나 명령 출력은 표시하지 않습니다. 긴 내용은 ↑ ↓로 넘기세요.
 
-[Timeline 미리보기](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/timeline.svg) · `l`에서 실행 구간 아래에 각 스레드의 최근 활동을 최신순으로 표시합니다. 스레드당 최대 256건을 메모리에 유지합니다. `h`로 이전 작업을 포함할 수 있습니다. 같은 공개 메시지가 두 형식으로 기록돼도 한 번만 표시합니다.
+[Timeline 미리보기](https://raw.githubusercontent.com/suwanly/codex-watch-kor/main/docs/timeline.png) · `l`에서 실행 구간 아래에 각 스레드의 최근 활동을 최신순으로 표시합니다. 스레드당 최대 256건을 메모리에 유지합니다. `h`로 이전 작업을 포함할 수 있습니다. 같은 공개 메시지가 두 형식으로 기록돼도 한 번만 표시합니다.
 
 ## 에이전트와 자동 배치
 
