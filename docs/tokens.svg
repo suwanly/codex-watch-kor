@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="586" viewBox="0 0 1140 586"><title>Codex Watch · tokens demo</title><rect width="1140" height="586" rx="20" fill="#121212"/><g font-family="Menlo,Consolas,monospace" font-size="16">
+<rect x="20" y="20" width="130" height="21" fill="#87d7ff"/>
+<text xml:space="preserve" x="20" y="36" fill="#121212" font-weight="700" textLength="130" lengthAdjust="spacingAndGlyphs"> CODEX WATCH </text>
+<rect x="150" y="20" width="20" height="21" fill="#303030"/>
+<rect x="170" y="20" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="170" y="36" fill="#dadada" font-weight="700" textLength="60" lengthAdjust="spacingAndGlyphs">TOKENS</text>
+<rect x="230" y="20" width="20" height="21" fill="#303030"/>
+<rect x="250" y="20" width="770" height="21" fill="#303030"/>
+<text xml:space="preserve" x="250" y="36" fill="#9e9e9e" font-weight="400" textLength="770" lengthAdjust="spacingAndGlyphs">·  DEMO AUTO  1/1                                                            </text>
+<rect x="1020" y="20" width="10" height="21" fill="#303030"/>
+<rect x="1030" y="20" width="80" height="21" fill="#303030"/>
+<text xml:space="preserve" x="1030" y="36" fill="#9e9e9e" font-weight="400" textLength="80" lengthAdjust="spacingAndGlyphs">11:40:12</text>
+<rect x="1110" y="20" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="30" y="57" fill="#dadada" font-weight="400" textLength="740" lengthAdjust="spacingAndGlyphs">CLI  /  checkout  ·  ba9dbc                                               </text>
+<text xml:space="preserve" x="780" y="57" fill="#ff8787" font-weight="400" textLength="130" lengthAdjust="spacingAndGlyphs">! 파일 중복 1</text>
+<text xml:space="preserve" x="930" y="57" fill="#ff8787" font-weight="400" textLength="80" lengthAdjust="spacingAndGlyphs">! 경고 1</text>
+<text xml:space="preserve" x="1030" y="57" fill="#87ffaf" font-weight="400" textLength="80" lengthAdjust="spacingAndGlyphs">4/6 진행</text>
+<text xml:space="preserve" x="30" y="78" fill="#87d7ff" font-weight="700" textLength="1080" lengthAdjust="spacingAndGlyphs">TOKEN ANALYTICS                                                                                             </text>
+<rect x="20" y="83" width="10" height="21" fill="#303030"/>
+<rect x="30" y="83" width="350" height="21" fill="#303030"/>
+<text xml:space="preserve" x="30" y="99" fill="#87d7ff" font-weight="700" textLength="350" lengthAdjust="spacingAndGlyphs">── 계정 한도   ·   12/24 11:40 기록</text>
+<rect x="380" y="83" width="740" height="21" fill="#303030"/>
+<text xml:space="preserve" x="50" y="120" fill="#dadada" font-weight="400" textLength="100" lengthAdjust="spacingAndGlyphs">5시간 한도</text>
+<text xml:space="preserve" x="210" y="120" fill="#87ffaf" font-weight="400" textLength="290" lengthAdjust="spacingAndGlyphs">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+<text xml:space="preserve" x="500" y="120" fill="#585858" font-weight="400" textLength="130" lengthAdjust="spacingAndGlyphs">─────────────</text>
+<text xml:space="preserve" x="660" y="120" fill="#87ffaf" font-weight="700" textLength="80" lengthAdjust="spacingAndGlyphs">70% 남음</text>
+<text xml:space="preserve" x="840" y="120" fill="#9e9e9e" font-weight="400" textLength="160" lengthAdjust="spacingAndGlyphs">12/24 12:40 갱신</text>
+<rect x="20" y="125" width="30" height="21" fill="#1c1c1c"/>
+<rect x="50" y="125" width="90" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="141" fill="#dadada" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs">주간 한도</text>
+<rect x="140" y="125" width="70" height="21" fill="#1c1c1c"/>
+<rect x="210" y="125" width="240" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="210" y="141" fill="#87ffaf" font-weight="400" textLength="240" lengthAdjust="spacingAndGlyphs">━━━━━━━━━━━━━━━━━━━━━━━━</text>
+<rect x="450" y="125" width="180" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="450" y="141" fill="#585858" font-weight="400" textLength="180" lengthAdjust="spacingAndGlyphs">──────────────────</text>
+<rect x="630" y="125" width="30" height="21" fill="#1c1c1c"/>
+<rect x="660" y="125" width="80" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="660" y="141" fill="#87ffaf" font-weight="700" textLength="80" lengthAdjust="spacingAndGlyphs">58% 남음</text>
+<rect x="740" y="125" width="100" height="21" fill="#1c1c1c"/>
+<rect x="840" y="125" width="160" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="840" y="141" fill="#9e9e9e" font-weight="400" textLength="160" lengthAdjust="spacingAndGlyphs">12/27 06:20 갱신</text>
+<rect x="1000" y="125" width="120" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="162" fill="#dadada" font-weight="400" textLength="190" lengthAdjust="spacingAndGlyphs">잔여 크레딧   12.50</text>
+<rect x="20" y="188" width="10" height="21" fill="#303030"/>
+<rect x="30" y="188" width="390" height="21" fill="#303030"/>
+<text xml:space="preserve" x="30" y="204" fill="#87d7ff" font-weight="700" textLength="390" lengthAdjust="spacingAndGlyphs">── 스레드 누적   ·   캐시는 입력에 포함</text>
+<rect x="420" y="188" width="700" height="21" fill="#303030"/>
+<rect x="20" y="209" width="30" height="21" fill="#1c1c1c"/>
+<rect x="50" y="209" width="80" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="225" fill="#9e9e9e" font-weight="400" textLength="80" lengthAdjust="spacingAndGlyphs">에이전트</text>
+<rect x="130" y="209" width="90" height="21" fill="#1c1c1c"/>
+<rect x="220" y="209" width="90" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="220" y="225" fill="#9e9e9e" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs">사용 비중</text>
+<rect x="310" y="209" width="360" height="21" fill="#1c1c1c"/>
+<rect x="670" y="209" width="40" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="670" y="225" fill="#9e9e9e" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">입력</text>
+<rect x="710" y="209" width="40" height="21" fill="#1c1c1c"/>
+<rect x="750" y="209" width="90" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="750" y="225" fill="#9e9e9e" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs">캐시 입력</text>
+<rect x="840" y="209" width="90" height="21" fill="#1c1c1c"/>
+<rect x="930" y="209" width="40" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="930" y="225" fill="#9e9e9e" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">출력</text>
+<rect x="970" y="209" width="90" height="21" fill="#1c1c1c"/>
+<rect x="1060" y="209" width="40" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="1060" y="225" fill="#9e9e9e" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">합계</text>
+<rect x="1100" y="209" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="246" fill="#87d7ff" font-weight="700" textLength="150" lengthAdjust="spacingAndGlyphs">합계           </text>
+<text xml:space="preserve" x="220" y="246" fill="#87d7ff" font-weight="400" textLength="280" lengthAdjust="spacingAndGlyphs">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+<text xml:space="preserve" x="510" y="246" fill="#87d7ff" font-weight="700" textLength="60" lengthAdjust="spacingAndGlyphs">100.0%</text>
+<text xml:space="preserve" x="650" y="246" fill="#87d7ff" font-weight="700" textLength="60" lengthAdjust="spacingAndGlyphs">40,480</text>
+<text xml:space="preserve" x="780" y="246" fill="#87d7ff" font-weight="700" textLength="60" lengthAdjust="spacingAndGlyphs">16,865</text>
+<text xml:space="preserve" x="910" y="246" fill="#87d7ff" font-weight="700" textLength="60" lengthAdjust="spacingAndGlyphs">10,120</text>
+<text xml:space="preserve" x="1040" y="246" fill="#87d7ff" font-weight="700" textLength="60" lengthAdjust="spacingAndGlyphs">50,600</text>
+<rect x="20" y="251" width="30" height="21" fill="#1c1c1c"/>
+<rect x="50" y="251" width="150" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="267" fill="#87d7ff" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">main           </text>
+<rect x="200" y="251" width="20" height="21" fill="#1c1c1c"/>
+<rect x="220" y="251" width="100" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="220" y="267" fill="#87d7ff" font-weight="400" textLength="100" lengthAdjust="spacingAndGlyphs">━━━━━━━━━━</text>
+<rect x="320" y="251" width="180" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="320" y="267" fill="#585858" font-weight="400" textLength="180" lengthAdjust="spacingAndGlyphs">──────────────────</text>
+<rect x="500" y="251" width="10" height="21" fill="#1c1c1c"/>
+<rect x="510" y="251" width="60" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="510" y="267" fill="#87d7ff" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs"> 36.4%</text>
+<rect x="570" y="251" width="80" height="21" fill="#1c1c1c"/>
+<rect x="650" y="251" width="60" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="650" y="267" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">14,736</text>
+<rect x="710" y="251" width="80" height="21" fill="#1c1c1c"/>
+<rect x="790" y="251" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="790" y="267" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">6,140</text>
+<rect x="840" y="251" width="80" height="21" fill="#1c1c1c"/>
+<rect x="920" y="251" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="920" y="267" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">3,684</text>
+<rect x="970" y="251" width="70" height="21" fill="#1c1c1c"/>
+<rect x="1040" y="251" width="60" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="1040" y="267" fill="#87d7ff" font-weight="700" textLength="60" lengthAdjust="spacingAndGlyphs">18,420</text>
+<rect x="1100" y="251" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="288" fill="#ffd787" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">Lovelace       </text>
+<text xml:space="preserve" x="220" y="288" fill="#ffd787" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">━━━━━</text>
+<text xml:space="preserve" x="270" y="288" fill="#585858" font-weight="400" textLength="230" lengthAdjust="spacingAndGlyphs">───────────────────────</text>
+<text xml:space="preserve" x="510" y="288" fill="#ffd787" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs"> 16.5%</text>
+<text xml:space="preserve" x="660" y="288" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">6,680</text>
+<text xml:space="preserve" x="790" y="288" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">2,783</text>
+<text xml:space="preserve" x="920" y="288" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">1,670</text>
+<text xml:space="preserve" x="1050" y="288" fill="#ffd787" font-weight="700" textLength="50" lengthAdjust="spacingAndGlyphs">8,350</text>
+<rect x="20" y="293" width="30" height="21" fill="#1c1c1c"/>
+<rect x="50" y="293" width="150" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="309" fill="#9e9e9e" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">Gauss          </text>
+<rect x="200" y="293" width="20" height="21" fill="#1c1c1c"/>
+<rect x="220" y="293" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="220" y="309" fill="#9e9e9e" font-weight="400" textLength="20" lengthAdjust="spacingAndGlyphs">━━</text>
+<rect x="240" y="293" width="260" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="240" y="309" fill="#585858" font-weight="400" textLength="260" lengthAdjust="spacingAndGlyphs">──────────────────────────</text>
+<rect x="500" y="293" width="10" height="21" fill="#1c1c1c"/>
+<rect x="510" y="293" width="60" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="510" y="309" fill="#9e9e9e" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">  7.7%</text>
+<rect x="570" y="293" width="90" height="21" fill="#1c1c1c"/>
+<rect x="660" y="293" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="660" y="309" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">3,128</text>
+<rect x="710" y="293" width="80" height="21" fill="#1c1c1c"/>
+<rect x="790" y="293" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="790" y="309" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">1,303</text>
+<rect x="840" y="293" width="100" height="21" fill="#1c1c1c"/>
+<rect x="940" y="293" width="30" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="940" y="309" fill="#bcbcbc" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">782</text>
+<rect x="970" y="293" width="80" height="21" fill="#1c1c1c"/>
+<rect x="1050" y="293" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="1050" y="309" fill="#9e9e9e" font-weight="700" textLength="50" lengthAdjust="spacingAndGlyphs">3,910</text>
+<rect x="1100" y="293" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="330" fill="#ff87af" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">Noether        </text>
+<text xml:space="preserve" x="220" y="330" fill="#ff87af" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">━━━━</text>
+<text xml:space="preserve" x="260" y="330" fill="#585858" font-weight="400" textLength="240" lengthAdjust="spacingAndGlyphs">────────────────────────</text>
+<text xml:space="preserve" x="510" y="330" fill="#ff87af" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs"> 14.2%</text>
+<text xml:space="preserve" x="660" y="330" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">5,768</text>
+<text xml:space="preserve" x="790" y="330" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">2,403</text>
+<text xml:space="preserve" x="920" y="330" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">1,442</text>
+<text xml:space="preserve" x="1050" y="330" fill="#ff87af" font-weight="700" textLength="50" lengthAdjust="spacingAndGlyphs">7,210</text>
+<rect x="20" y="335" width="30" height="21" fill="#1c1c1c"/>
+<rect x="50" y="335" width="150" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="351" fill="#9e9e9e" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">Turing         </text>
+<rect x="200" y="335" width="20" height="21" fill="#1c1c1c"/>
+<rect x="220" y="335" width="30" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="220" y="351" fill="#9e9e9e" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">━━━</text>
+<rect x="250" y="335" width="250" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="250" y="351" fill="#585858" font-weight="400" textLength="250" lengthAdjust="spacingAndGlyphs">─────────────────────────</text>
+<rect x="500" y="335" width="10" height="21" fill="#1c1c1c"/>
+<rect x="510" y="335" width="60" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="510" y="351" fill="#9e9e9e" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs"> 10.2%</text>
+<rect x="570" y="335" width="90" height="21" fill="#1c1c1c"/>
+<rect x="660" y="335" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="660" y="351" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">4,136</text>
+<rect x="710" y="335" width="80" height="21" fill="#1c1c1c"/>
+<rect x="790" y="335" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="790" y="351" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">1,723</text>
+<rect x="840" y="335" width="80" height="21" fill="#1c1c1c"/>
+<rect x="920" y="335" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="920" y="351" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">1,034</text>
+<rect x="970" y="335" width="80" height="21" fill="#1c1c1c"/>
+<rect x="1050" y="335" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="1050" y="351" fill="#9e9e9e" font-weight="700" textLength="50" lengthAdjust="spacingAndGlyphs">5,170</text>
+<rect x="1100" y="335" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="372" fill="#87afff" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">Hopper         </text>
+<text xml:space="preserve" x="220" y="372" fill="#87afff" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">━━━</text>
+<text xml:space="preserve" x="250" y="372" fill="#585858" font-weight="400" textLength="250" lengthAdjust="spacingAndGlyphs">─────────────────────────</text>
+<text xml:space="preserve" x="510" y="372" fill="#87afff" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">  9.6%</text>
+<text xml:space="preserve" x="660" y="372" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">3,888</text>
+<text xml:space="preserve" x="790" y="372" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">1,620</text>
+<text xml:space="preserve" x="940" y="372" fill="#bcbcbc" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">972</text>
+<text xml:space="preserve" x="1050" y="372" fill="#87afff" font-weight="700" textLength="50" lengthAdjust="spacingAndGlyphs">4,860</text>
+<rect x="20" y="377" width="30" height="21" fill="#1c1c1c"/>
+<rect x="50" y="377" width="150" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="393" fill="#ffaf87" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">Curie          </text>
+<rect x="200" y="377" width="20" height="21" fill="#1c1c1c"/>
+<rect x="220" y="377" width="10" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="220" y="393" fill="#ffaf87" font-weight="400" textLength="10" lengthAdjust="spacingAndGlyphs">━</text>
+<rect x="230" y="377" width="270" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="230" y="393" fill="#585858" font-weight="400" textLength="270" lengthAdjust="spacingAndGlyphs">───────────────────────────</text>
+<rect x="500" y="377" width="10" height="21" fill="#1c1c1c"/>
+<rect x="510" y="377" width="60" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="510" y="393" fill="#ffaf87" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">  5.3%</text>
+<rect x="570" y="377" width="90" height="21" fill="#1c1c1c"/>
+<rect x="660" y="377" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="660" y="393" fill="#bcbcbc" font-weight="400" textLength="50" lengthAdjust="spacingAndGlyphs">2,144</text>
+<rect x="710" y="377" width="100" height="21" fill="#1c1c1c"/>
+<rect x="810" y="377" width="30" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="810" y="393" fill="#bcbcbc" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">893</text>
+<rect x="840" y="377" width="100" height="21" fill="#1c1c1c"/>
+<rect x="940" y="377" width="30" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="940" y="393" fill="#bcbcbc" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">536</text>
+<rect x="970" y="377" width="80" height="21" fill="#1c1c1c"/>
+<rect x="1050" y="377" width="50" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="1050" y="393" fill="#ffaf87" font-weight="700" textLength="50" lengthAdjust="spacingAndGlyphs">2,680</text>
+<rect x="1100" y="377" width="20" height="21" fill="#1c1c1c"/>
+<rect x="20" y="419" width="10" height="21" fill="#303030"/>
+<rect x="30" y="419" width="150" height="21" fill="#303030"/>
+<text xml:space="preserve" x="30" y="435" fill="#87d7ff" font-weight="700" textLength="150" lengthAdjust="spacingAndGlyphs">── 비용 및 예산</text>
+<rect x="180" y="419" width="940" height="21" fill="#303030"/>
+<text xml:space="preserve" x="50" y="456" fill="#9e9e9e" font-weight="400" textLength="510" lengthAdjust="spacingAndGlyphs">예상 비용 미표시 · --rates 입력,캐시,출력 설정 필요</text>
+<rect x="20" y="545" width="10" height="21" fill="#303030"/>
+<rect x="30" y="545" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="30" y="561" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">i</text>
+<rect x="40" y="545" width="10" height="21" fill="#303030"/>
+<rect x="50" y="545" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="50" y="561" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">상세</text>
+<rect x="90" y="545" width="20" height="21" fill="#303030"/>
+<rect x="110" y="545" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="110" y="561" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">u</text>
+<rect x="120" y="545" width="10" height="21" fill="#303030"/>
+<rect x="130" y="545" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="130" y="561" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">토큰</text>
+<rect x="170" y="545" width="20" height="21" fill="#303030"/>
+<rect x="190" y="545" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="190" y="561" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">o</text>
+<rect x="200" y="545" width="10" height="21" fill="#303030"/>
+<rect x="210" y="545" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="210" y="561" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">파일맵</text>
+<rect x="270" y="545" width="20" height="21" fill="#303030"/>
+<rect x="290" y="545" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="290" y="561" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">d</text>
+<rect x="300" y="545" width="10" height="21" fill="#303030"/>
+<rect x="310" y="545" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="310" y="561" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">경고</text>
+<rect x="350" y="545" width="20" height="21" fill="#303030"/>
+<rect x="370" y="545" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="370" y="561" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">g</text>
+<rect x="380" y="545" width="10" height="21" fill="#303030"/>
+<rect x="390" y="545" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="390" y="561" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">그래프</text>
+<rect x="450" y="545" width="20" height="21" fill="#303030"/>
+<rect x="470" y="545" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="470" y="561" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">t</text>
+<rect x="480" y="545" width="10" height="21" fill="#303030"/>
+<rect x="490" y="545" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="490" y="561" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">트리</text>
+<rect x="530" y="545" width="20" height="21" fill="#303030"/>
+<rect x="550" y="545" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="550" y="561" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">m</text>
+<rect x="560" y="545" width="10" height="21" fill="#303030"/>
+<rect x="570" y="545" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="570" y="561" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">메시지</text>
+<rect x="630" y="545" width="20" height="21" fill="#303030"/>
+<rect x="650" y="545" width="20" height="21" fill="#303030"/>
+<text xml:space="preserve" x="650" y="561" fill="#87d7ff" font-weight="700" textLength="20" lengthAdjust="spacingAndGlyphs">←→</text>
+<rect x="670" y="545" width="10" height="21" fill="#303030"/>
+<rect x="680" y="545" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="680" y="561" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">세션</text>
+<rect x="720" y="545" width="20" height="21" fill="#303030"/>
+<rect x="740" y="545" width="20" height="21" fill="#303030"/>
+<text xml:space="preserve" x="740" y="561" fill="#87d7ff" font-weight="700" textLength="20" lengthAdjust="spacingAndGlyphs">↑↓</text>
+<rect x="760" y="545" width="10" height="21" fill="#303030"/>
+<rect x="770" y="545" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="770" y="561" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">페이지</text>
+<rect x="830" y="545" width="20" height="21" fill="#303030"/>
+<rect x="850" y="545" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="850" y="561" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">?</text>
+<rect x="860" y="545" width="10" height="21" fill="#303030"/>
+<rect x="870" y="545" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="870" y="561" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">도움말</text>
+<rect x="930" y="545" width="20" height="21" fill="#303030"/>
+<rect x="950" y="545" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="950" y="561" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">q</text>
+<rect x="960" y="545" width="10" height="21" fill="#303030"/>
+<rect x="970" y="545" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="970" y="561" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">종료</text>
+<rect x="1010" y="545" width="110" height="21" fill="#303030"/>
+</g></svg>

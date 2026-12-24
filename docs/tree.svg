@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="523" viewBox="0 0 1140 523"><title>Codex Watch · tree demo</title><rect width="1140" height="523" rx="20" fill="#121212"/><g font-family="Menlo,Consolas,monospace" font-size="16">
+<rect x="20" y="20" width="130" height="21" fill="#87d7ff"/>
+<text xml:space="preserve" x="20" y="36" fill="#121212" font-weight="700" textLength="130" lengthAdjust="spacingAndGlyphs"> CODEX WATCH </text>
+<rect x="150" y="20" width="20" height="21" fill="#303030"/>
+<rect x="170" y="20" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="170" y="36" fill="#dadada" font-weight="700" textLength="40" lengthAdjust="spacingAndGlyphs">TREE</text>
+<rect x="210" y="20" width="20" height="21" fill="#303030"/>
+<rect x="230" y="20" width="790" height="21" fill="#303030"/>
+<text xml:space="preserve" x="230" y="36" fill="#9e9e9e" font-weight="400" textLength="790" lengthAdjust="spacingAndGlyphs">·  DEMO AUTO  1/1                                                              </text>
+<rect x="1020" y="20" width="10" height="21" fill="#303030"/>
+<rect x="1030" y="20" width="80" height="21" fill="#303030"/>
+<text xml:space="preserve" x="1030" y="36" fill="#9e9e9e" font-weight="400" textLength="80" lengthAdjust="spacingAndGlyphs">11:40:12</text>
+<rect x="1110" y="20" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="30" y="57" fill="#dadada" font-weight="400" textLength="740" lengthAdjust="spacingAndGlyphs">CLI  /  checkout  ·  ba9dbc                                               </text>
+<text xml:space="preserve" x="780" y="57" fill="#ff8787" font-weight="400" textLength="130" lengthAdjust="spacingAndGlyphs">! 파일 중복 1</text>
+<text xml:space="preserve" x="930" y="57" fill="#ff8787" font-weight="400" textLength="80" lengthAdjust="spacingAndGlyphs">! 경고 1</text>
+<text xml:space="preserve" x="1030" y="57" fill="#87ffaf" font-weight="400" textLength="80" lengthAdjust="spacingAndGlyphs">4/6 진행</text>
+<text xml:space="preserve" x="30" y="78" fill="#87d7ff" font-weight="700" textLength="1080" lengthAdjust="spacingAndGlyphs">AGENT TREE    생성 관계  /  스레드 누적 토큰                                                                </text>
+<rect x="20" y="83" width="10" height="21" fill="#303030"/>
+<rect x="30" y="83" width="80" height="21" fill="#303030"/>
+<text xml:space="preserve" x="30" y="99" fill="#87d7ff" font-weight="700" textLength="80" lengthAdjust="spacingAndGlyphs">── AGENT</text>
+<rect x="110" y="83" width="270" height="21" fill="#303030"/>
+<rect x="380" y="83" width="80" height="21" fill="#303030"/>
+<text xml:space="preserve" x="380" y="99" fill="#9e9e9e" font-weight="700" textLength="80" lengthAdjust="spacingAndGlyphs">BACKBONE</text>
+<rect x="460" y="83" width="220" height="21" fill="#303030"/>
+<rect x="680" y="83" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="680" y="99" fill="#9e9e9e" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">추론</text>
+<rect x="720" y="83" width="30" height="21" fill="#303030"/>
+<rect x="750" y="83" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="750" y="99" fill="#9e9e9e" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">상태</text>
+<rect x="790" y="83" width="200" height="21" fill="#303030"/>
+<rect x="990" y="83" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="990" y="99" fill="#9e9e9e" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">토큰</text>
+<rect x="1030" y="83" width="20" height="21" fill="#303030"/>
+<rect x="1050" y="83" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="1050" y="99" fill="#9e9e9e" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">최근</text>
+<rect x="1090" y="83" width="30" height="21" fill="#303030"/>
+<text xml:space="preserve" x="30" y="120" fill="#87d7ff" font-weight="400" textLength="20" lengthAdjust="spacingAndGlyphs">◆ </text>
+<text xml:space="preserve" x="50" y="120" fill="#87d7ff" font-weight="700" textLength="320" lengthAdjust="spacingAndGlyphs">main                            </text>
+<text xml:space="preserve" x="380" y="120" fill="#dadada" font-weight="400" textLength="290" lengthAdjust="spacingAndGlyphs">demo-large                   </text>
+<text xml:space="preserve" x="680" y="120" fill="#d7afff" font-weight="700" textLength="40" lengthAdjust="spacingAndGlyphs">▰▰▰▱</text>
+<text xml:space="preserve" x="750" y="120" fill="#d7afff" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">⠼ 압축 중      </text>
+<text xml:space="preserve" x="910" y="120" fill="#dadada" font-weight="400" textLength="120" lengthAdjust="spacingAndGlyphs">      18,420</text>
+<text xml:space="preserve" x="1050" y="120" fill="#9e9e9e" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">2s    </text>
+<rect x="20" y="125" width="10" height="21" fill="#1c1c1c"/>
+<rect x="30" y="125" width="20" height="21" fill="#1c1c1c"/>
+<rect x="50" y="125" width="1050" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="50" y="141" fill="#9e9e9e" font-weight="400" textLength="1050" lengthAdjust="spacingAndGlyphs">결제 화면 개편 조율 중                                                                                   </text>
+<rect x="1100" y="125" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="162" fill="#808080" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">├─ </text>
+<text xml:space="preserve" x="60" y="162" fill="#ffd787" font-weight="700" textLength="310" lengthAdjust="spacingAndGlyphs">Lovelace                       </text>
+<text xml:space="preserve" x="380" y="162" fill="#dadada" font-weight="400" textLength="290" lengthAdjust="spacingAndGlyphs">demo-small                   </text>
+<text xml:space="preserve" x="680" y="162" fill="#87d7ff" font-weight="700" textLength="40" lengthAdjust="spacingAndGlyphs">▰▰▱▱</text>
+<text xml:space="preserve" x="750" y="162" fill="#87ffaf" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">⠼ 진행         </text>
+<text xml:space="preserve" x="910" y="162" fill="#dadada" font-weight="400" textLength="120" lengthAdjust="spacingAndGlyphs">       8,350</text>
+<text xml:space="preserve" x="1050" y="162" fill="#9e9e9e" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">1s    </text>
+<rect x="20" y="167" width="10" height="21" fill="#1c1c1c"/>
+<rect x="30" y="167" width="30" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="183" fill="#6c6c6c" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">│  </text>
+<rect x="60" y="167" width="1040" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="60" y="183" fill="#9e9e9e" font-weight="400" textLength="1040" lengthAdjust="spacingAndGlyphs">billing  ·  중복 결제 방지 로직 수정 중                                                                 </text>
+<rect x="1100" y="167" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="204" fill="#808080" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">│  └─ </text>
+<text xml:space="preserve" x="90" y="204" fill="#9e9e9e" font-weight="700" textLength="280" lengthAdjust="spacingAndGlyphs">Gauss                       </text>
+<text xml:space="preserve" x="380" y="204" fill="#9e9e9e" font-weight="400" textLength="290" lengthAdjust="spacingAndGlyphs">demo-small                   </text>
+<text xml:space="preserve" x="680" y="204" fill="#9e9e9e" font-weight="700" textLength="40" lengthAdjust="spacingAndGlyphs">▰▱▱▱</text>
+<text xml:space="preserve" x="750" y="204" fill="#9e9e9e" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">✓ 완료         </text>
+<text xml:space="preserve" x="910" y="204" fill="#9e9e9e" font-weight="400" textLength="120" lengthAdjust="spacingAndGlyphs">       3,910</text>
+<text xml:space="preserve" x="1050" y="204" fill="#9e9e9e" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">27s   </text>
+<rect x="20" y="209" width="10" height="21" fill="#1c1c1c"/>
+<rect x="30" y="209" width="60" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="225" fill="#6c6c6c" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">│     </text>
+<rect x="90" y="209" width="1010" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="90" y="225" fill="#9e9e9e" font-weight="400" textLength="1010" lengthAdjust="spacingAndGlyphs">queue  ·  재시도 순서 테스트 통과                                                                    </text>
+<rect x="1100" y="209" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="246" fill="#808080" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">├─ </text>
+<text xml:space="preserve" x="60" y="246" fill="#ff87af" font-weight="700" textLength="310" lengthAdjust="spacingAndGlyphs">Noether                        </text>
+<text xml:space="preserve" x="380" y="246" fill="#dadada" font-weight="400" textLength="290" lengthAdjust="spacingAndGlyphs">demo-small                   </text>
+<text xml:space="preserve" x="680" y="246" fill="#ff87d7" font-weight="700" textLength="40" lengthAdjust="spacingAndGlyphs">▰▰▰▰</text>
+<text xml:space="preserve" x="750" y="246" fill="#87ffaf" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">⠼ 진행         </text>
+<text xml:space="preserve" x="910" y="246" fill="#dadada" font-weight="400" textLength="120" lengthAdjust="spacingAndGlyphs">       7,210</text>
+<text xml:space="preserve" x="1050" y="246" fill="#9e9e9e" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">2s    </text>
+<rect x="20" y="251" width="10" height="21" fill="#1c1c1c"/>
+<rect x="30" y="251" width="30" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="267" fill="#6c6c6c" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">│  </text>
+<rect x="60" y="251" width="1040" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="60" y="267" fill="#9e9e9e" font-weight="400" textLength="1040" lengthAdjust="spacingAndGlyphs">ledger  ·  정산 금액과 환불 내역 대조 중                                                                </text>
+<rect x="1100" y="251" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="288" fill="#808080" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">│  └─ </text>
+<text xml:space="preserve" x="90" y="288" fill="#9e9e9e" font-weight="700" textLength="280" lengthAdjust="spacingAndGlyphs">Turing                      </text>
+<text xml:space="preserve" x="380" y="288" fill="#9e9e9e" font-weight="400" textLength="290" lengthAdjust="spacingAndGlyphs">demo-small                   </text>
+<text xml:space="preserve" x="680" y="288" fill="#9e9e9e" font-weight="700" textLength="40" lengthAdjust="spacingAndGlyphs">▰▰▱▱</text>
+<text xml:space="preserve" x="750" y="288" fill="#9e9e9e" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">✓ 완료         </text>
+<text xml:space="preserve" x="910" y="288" fill="#9e9e9e" font-weight="400" textLength="120" lengthAdjust="spacingAndGlyphs">       5,170</text>
+<text xml:space="preserve" x="1050" y="288" fill="#9e9e9e" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">15s   </text>
+<rect x="20" y="293" width="10" height="21" fill="#1c1c1c"/>
+<rect x="30" y="293" width="60" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="309" fill="#6c6c6c" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">│     </text>
+<rect x="90" y="293" width="1010" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="90" y="309" fill="#9e9e9e" font-weight="400" textLength="1010" lengthAdjust="spacingAndGlyphs">db  ·  주문 인덱스 추가 완료                                                                         </text>
+<rect x="1100" y="293" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="330" fill="#808080" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">├─ </text>
+<text xml:space="preserve" x="60" y="330" fill="#87afff" font-weight="700" textLength="310" lengthAdjust="spacingAndGlyphs">Hopper                         </text>
+<text xml:space="preserve" x="380" y="330" fill="#dadada" font-weight="400" textLength="290" lengthAdjust="spacingAndGlyphs">demo-small                   </text>
+<text xml:space="preserve" x="680" y="330" fill="#87ffaf" font-weight="700" textLength="40" lengthAdjust="spacingAndGlyphs">▰▱▱▱</text>
+<text xml:space="preserve" x="750" y="330" fill="#87ffaf" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">⠼ 진행         </text>
+<text xml:space="preserve" x="910" y="330" fill="#dadada" font-weight="400" textLength="120" lengthAdjust="spacingAndGlyphs">       4,860</text>
+<text xml:space="preserve" x="1050" y="330" fill="#9e9e9e" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">4s    </text>
+<rect x="20" y="335" width="10" height="21" fill="#1c1c1c"/>
+<rect x="30" y="335" width="30" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="351" fill="#6c6c6c" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">│  </text>
+<rect x="60" y="335" width="1040" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="60" y="351" fill="#9e9e9e" font-weight="400" textLength="1040" lengthAdjust="spacingAndGlyphs">notify  ·  영수증 알림 문구 검토 중                                                                     </text>
+<rect x="1100" y="335" width="20" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="30" y="372" fill="#808080" font-weight="400" textLength="30" lengthAdjust="spacingAndGlyphs">└─ </text>
+<text xml:space="preserve" x="60" y="372" fill="#ffaf87" font-weight="700" textLength="310" lengthAdjust="spacingAndGlyphs">Curie                          </text>
+<text xml:space="preserve" x="380" y="372" fill="#dadada" font-weight="400" textLength="290" lengthAdjust="spacingAndGlyphs">demo-small                   </text>
+<text xml:space="preserve" x="680" y="372" fill="#d7afff" font-weight="700" textLength="40" lengthAdjust="spacingAndGlyphs">▰▰▰▱</text>
+<text xml:space="preserve" x="750" y="372" fill="#ff8787" font-weight="400" textLength="150" lengthAdjust="spacingAndGlyphs">! 실패 반복 ×3 </text>
+<text xml:space="preserve" x="910" y="372" fill="#dadada" font-weight="400" textLength="120" lengthAdjust="spacingAndGlyphs">       2,680</text>
+<text xml:space="preserve" x="1050" y="372" fill="#9e9e9e" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">3s    </text>
+<rect x="20" y="377" width="10" height="21" fill="#1c1c1c"/>
+<rect x="30" y="377" width="30" height="21" fill="#1c1c1c"/>
+<rect x="60" y="377" width="1040" height="21" fill="#1c1c1c"/>
+<text xml:space="preserve" x="60" y="393" fill="#9e9e9e" font-weight="400" textLength="1040" lengthAdjust="spacingAndGlyphs">search  ·  날짜 필터 오류 재현 중                                                                       </text>
+<rect x="1100" y="377" width="20" height="21" fill="#1c1c1c"/>
+<rect x="20" y="482" width="10" height="21" fill="#303030"/>
+<rect x="30" y="482" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="30" y="498" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">i</text>
+<rect x="40" y="482" width="10" height="21" fill="#303030"/>
+<rect x="50" y="482" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="50" y="498" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">상세</text>
+<rect x="90" y="482" width="20" height="21" fill="#303030"/>
+<rect x="110" y="482" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="110" y="498" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">u</text>
+<rect x="120" y="482" width="10" height="21" fill="#303030"/>
+<rect x="130" y="482" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="130" y="498" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">토큰</text>
+<rect x="170" y="482" width="20" height="21" fill="#303030"/>
+<rect x="190" y="482" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="190" y="498" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">o</text>
+<rect x="200" y="482" width="10" height="21" fill="#303030"/>
+<rect x="210" y="482" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="210" y="498" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">파일맵</text>
+<rect x="270" y="482" width="20" height="21" fill="#303030"/>
+<rect x="290" y="482" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="290" y="498" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">d</text>
+<rect x="300" y="482" width="10" height="21" fill="#303030"/>
+<rect x="310" y="482" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="310" y="498" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">경고</text>
+<rect x="350" y="482" width="20" height="21" fill="#303030"/>
+<rect x="370" y="482" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="370" y="498" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">g</text>
+<rect x="380" y="482" width="10" height="21" fill="#303030"/>
+<rect x="390" y="482" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="390" y="498" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">그래프</text>
+<rect x="450" y="482" width="20" height="21" fill="#303030"/>
+<rect x="470" y="482" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="470" y="498" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">t</text>
+<rect x="480" y="482" width="10" height="21" fill="#303030"/>
+<rect x="490" y="482" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="490" y="498" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">트리</text>
+<rect x="530" y="482" width="20" height="21" fill="#303030"/>
+<rect x="550" y="482" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="550" y="498" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">m</text>
+<rect x="560" y="482" width="10" height="21" fill="#303030"/>
+<rect x="570" y="482" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="570" y="498" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">메시지</text>
+<rect x="630" y="482" width="20" height="21" fill="#303030"/>
+<rect x="650" y="482" width="20" height="21" fill="#303030"/>
+<text xml:space="preserve" x="650" y="498" fill="#87d7ff" font-weight="700" textLength="20" lengthAdjust="spacingAndGlyphs">←→</text>
+<rect x="670" y="482" width="10" height="21" fill="#303030"/>
+<rect x="680" y="482" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="680" y="498" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">세션</text>
+<rect x="720" y="482" width="20" height="21" fill="#303030"/>
+<rect x="740" y="482" width="20" height="21" fill="#303030"/>
+<text xml:space="preserve" x="740" y="498" fill="#87d7ff" font-weight="700" textLength="20" lengthAdjust="spacingAndGlyphs">↑↓</text>
+<rect x="760" y="482" width="10" height="21" fill="#303030"/>
+<rect x="770" y="482" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="770" y="498" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">페이지</text>
+<rect x="830" y="482" width="20" height="21" fill="#303030"/>
+<rect x="850" y="482" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="850" y="498" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">?</text>
+<rect x="860" y="482" width="10" height="21" fill="#303030"/>
+<rect x="870" y="482" width="60" height="21" fill="#303030"/>
+<text xml:space="preserve" x="870" y="498" fill="#bcbcbc" font-weight="400" textLength="60" lengthAdjust="spacingAndGlyphs">도움말</text>
+<rect x="930" y="482" width="20" height="21" fill="#303030"/>
+<rect x="950" y="482" width="10" height="21" fill="#303030"/>
+<text xml:space="preserve" x="950" y="498" fill="#87d7ff" font-weight="700" textLength="10" lengthAdjust="spacingAndGlyphs">q</text>
+<rect x="960" y="482" width="10" height="21" fill="#303030"/>
+<rect x="970" y="482" width="40" height="21" fill="#303030"/>
+<text xml:space="preserve" x="970" y="498" fill="#bcbcbc" font-weight="400" textLength="40" lengthAdjust="spacingAndGlyphs">종료</text>
+<rect x="1010" y="482" width="110" height="21" fill="#303030"/>
+</g></svg>
